@@ -50,7 +50,7 @@ jobs:
         run: uv sync --locked --no-default-groups
 
       - name: Setup arduino-cli
-        uses: arduino/setup-arduino-cli@81d310742121c928ea9c8bbd407b4217b432ae02 # v2.0.0
+        uses: arduino/setup-arduino-cli@b3cda96fddef6af6c56b4c5efb5c47e2357935db # v2.1.0
 
       - name: Install pinned Arduino core and libraries
         run: make firmware-setup
@@ -92,7 +92,7 @@ jobs:
         run: uv sync --locked --no-default-groups
 
       - name: Setup arduino-cli
-        uses: arduino/setup-arduino-cli@81d310742121c928ea9c8bbd407b4217b432ae02 # v2.0.0
+        uses: arduino/setup-arduino-cli@b3cda96fddef6af6c56b4c5efb5c47e2357935db # v2.1.0
 
       - name: Install pinned Arduino core and libraries
         run: make firmware-setup
